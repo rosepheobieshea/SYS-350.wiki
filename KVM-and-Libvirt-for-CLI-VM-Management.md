@@ -64,4 +64,4 @@ virt-install
 --graphics vnc,listen=0.0.0.0 
 --boot uefi
 ```
-** Note: ** After 
+**Note:** After install commands is run, a graphical console for the guest operating system may be reached at the host's ip address on port 9090
