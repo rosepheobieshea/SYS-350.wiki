@@ -28,5 +28,5 @@ VM graphical console is available \
 
 
 
-
+# Reflection
 I appreciated seeing how terraform can be used to quickly deploy multiple different types of VMs very quickly and repeatably. This method definitely feels a lot more robust and flexible than doing something like creating a custom bash script to achieve the same thing with virsh commands. That being said, I did find the syntax of writing in HCL/JSON somewhat difficult - especially since I was using a editor on my local machine and then copying the text over to the remote machine multiple times. I think in the future I need to find a better method fro file transfer and JSON editing. I think in the future I might also edit how my terraform files are written so that they are easier to copy into new VM configurations.
