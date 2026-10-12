@@ -34,3 +34,11 @@ MySQL working
 ## Deliverable 4
 <img width="938" height="64" alt="image" src="https://github.com/user-attachments/assets/0957f5ff-31c0-4895-8e02-ee5af3f66c50" /> \
 Connection to a different network segment blocked, as expected.
+
+
+## Deliverable 5
+<img width="273" height="94" alt="image" src="https://github.com/user-attachments/assets/8285938a-da4c-4c84-8b54-fed3b09e38e4" /> \
+<img width="420" height="266" alt="image" src="https://github.com/user-attachments/assets/f7bb1772-e118-4a82-b29c-af33f84a924f" /> \
+<img width="486" height="148" alt="image" src="https://github.com/user-attachments/assets/0d12533e-87fc-4443-b128-ab236a4e6a4d" /> \
+
+## Deliverable 6
