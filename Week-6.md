@@ -1,4 +1,4 @@
 # Deliverables
 ## Deliverable 1
-<img width="559" height="96" alt="image" src="https://github.com/user-attachments/assets/abd96735-8576-4ee1-b607-ace9ddf8558e" /> \
+<img width="559" height="81" alt="image" src="https://github.com/user-attachments/assets/e7e3d12f-7cbc-4340-83c8-c021b6beaefd" /> \
 All three networks are created
