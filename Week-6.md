@@ -42,3 +42,12 @@ Connection to a different network segment blocked, as expected.
 <img width="486" height="148" alt="image" src="https://github.com/user-attachments/assets/0d12533e-87fc-4443-b128-ab236a4e6a4d" /> \
 
 ## Deliverable 6
+<img width="415" height="113" alt="image" src="https://github.com/user-attachments/assets/729557fe-9604-490c-aecb-1240b266b1aa" /> \
+All three VMs are running 
+<img width="505" height="767" alt="image" src="https://github.com/user-attachments/assets/f69832f4-869b-4097-904f-24e14c73d115" /> \
+VM details for each box
+
+## Deliverable 7
+<img width="369" height="122" alt="image" src="https://github.com/user-attachments/assets/ccf913e4-bfc0-42c1-b480-721e4741f7ba" /> \
+Corporate network segment exists and is active
+
