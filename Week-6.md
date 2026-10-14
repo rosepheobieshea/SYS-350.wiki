@@ -5,7 +5,7 @@ All three networks are created.
 
 ## Deliverable 2
 <img width="877" height="170" alt="image" src="https://github.com/user-attachments/assets/f01e9afc-8cce-494f-ba56-2081411b7ccc" /> \
-9 containers running, with logseq and axcalidraw as my own self-hosted choices.
+9 containers running, with logseq and excalidraw as my own self-hosted choices.
 
 ## Deliverable 3
 <img width="954" height="732" alt="image" src="https://github.com/user-attachments/assets/b4a950ae-9848-4724-a0cc-7cb612b76b4e" /> \
@@ -42,28 +42,23 @@ Connection to a different network segment blocked, as expected.
 <img width="486" height="148" alt="image" src="https://github.com/user-attachments/assets/0d12533e-87fc-4443-b128-ab236a4e6a4d" /> \
 
 ## Deliverable 6
-<img width="415" height="113" alt="image" src="https://github.com/user-attachments/assets/729557fe-9604-490c-aecb-1240b266b1aa" /> \
-All three VMs are running 
-<img width="505" height="767" alt="image" src="https://github.com/user-attachments/assets/f69832f4-869b-4097-904f-24e14c73d115" /> \
-VM details for each box
+<img width="589" height="266" alt="{6A51AFF0-C0C6-4743-B32C-61AB19C37D3C}" src="https://github.com/user-attachments/assets/5b7853cb-1e0c-4cfe-bace-1751d7d0f04c" /> \
+Logseq and excalidraw are added to my `.tfvars` file
 
 ## Deliverable 7
-<img width="369" height="122" alt="image" src="https://github.com/user-attachments/assets/ccf913e4-bfc0-42c1-b480-721e4741f7ba" /> \
-Corporate network segment exists and is active
-
-## Deliverable 8:
 <img width="547" height="147" alt="{D70A92E7-8826-4376-9E38-1BAEFC44AE22}" src="https://github.com/user-attachments/assets/7321be70-7790-45cd-9c1d-ad611163d40c" /> \
 <img width="634" height="614" alt="{14E9DEA4-420E-47F5-B395-0936ABAB40D2}" src="https://github.com/user-attachments/assets/faa2215e-5b0b-49d0-b365-5a9ae123e113" /> \
 <img width="618" height="322" alt="{366C3F24-70A4-4FE1-8411-A8F0B9EE2E2B}" src="https://github.com/user-attachments/assets/29df6925-2c73-42d1-8718-59a111e0518b" /> \
 All three vms are running with correct configuration
 
-## Deliverable 9
-**COME BACK TO ME**
+## Deliverable 8
+<img width="369" height="122" alt="image" src="https://github.com/user-attachments/assets/ccf913e4-bfc0-42c1-b480-721e4741f7ba" /> \
+Corporate network segment exists and is active
 
-## Deliverable 10
+## Deliverable 9
 See `enterprise-build/main.tf` in Code section of repo
 
-## Deliverable 11
+## Deliverable 10
 <img width="1280" height="1005" alt="{6B898C0C-33F8-4D62-84A5-A0C31F4F5CE6}" src="https://github.com/user-attachments/assets/8c62a4d7-12e3-40f0-a5ba-f87e6ad44a3d" /> \
 Access ubuntu VM via cockpit
 
@@ -73,6 +68,5 @@ Access windows server VM via cockpit
 <img width="1280" height="1005" alt="{A9429723-CED6-4E9A-911D-863D62F5DCF8}" src="https://github.com/user-attachments/assets/40719853-55fa-46ca-954f-0912f834f0f0" /> \
 Access windows 11 VM via cockpit
 
-## Deliverable 12
 
 
