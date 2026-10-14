@@ -51,3 +51,28 @@ VM details for each box
 <img width="369" height="122" alt="image" src="https://github.com/user-attachments/assets/ccf913e4-bfc0-42c1-b480-721e4741f7ba" /> \
 Corporate network segment exists and is active
 
+## Deliverable 8:
+<img width="547" height="147" alt="{D70A92E7-8826-4376-9E38-1BAEFC44AE22}" src="https://github.com/user-attachments/assets/7321be70-7790-45cd-9c1d-ad611163d40c" /> \
+<img width="634" height="614" alt="{14E9DEA4-420E-47F5-B395-0936ABAB40D2}" src="https://github.com/user-attachments/assets/faa2215e-5b0b-49d0-b365-5a9ae123e113" /> \
+<img width="618" height="322" alt="{366C3F24-70A4-4FE1-8411-A8F0B9EE2E2B}" src="https://github.com/user-attachments/assets/29df6925-2c73-42d1-8718-59a111e0518b" /> \
+All three vms are running with correct configuration
+
+## Deliverable 9
+**COME BACK TO ME**
+
+## Deliverable 10
+See `enterprise-build/main.tf` in Code section of repo
+
+## Deliverable 11
+<img width="1280" height="1005" alt="{6B898C0C-33F8-4D62-84A5-A0C31F4F5CE6}" src="https://github.com/user-attachments/assets/8c62a4d7-12e3-40f0-a5ba-f87e6ad44a3d" /> \
+Access ubuntu VM via cockpit
+
+<img width="1280" height="1005" alt="{84FA307D-3A0E-4D76-B481-198CB338B535}" src="https://github.com/user-attachments/assets/263916d7-17bb-4ada-8bf5-7154bf3cc046" /> \
+Access windows server VM via cockpit
+
+<img width="1280" height="1005" alt="{A9429723-CED6-4E9A-911D-863D62F5DCF8}" src="https://github.com/user-attachments/assets/40719853-55fa-46ca-954f-0912f834f0f0" /> \
+Access windows 11 VM via cockpit
+
+## Deliverable 12
+
+
