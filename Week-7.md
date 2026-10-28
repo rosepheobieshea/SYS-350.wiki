@@ -14,3 +14,19 @@ Terraform init completes successfully. See code in `floci` directory for further
 <img width="1196" height="478" alt="{EBE371E8-0AD0-4D6E-AB25-7F3C0436A660}" src="https://github.com/user-attachments/assets/0bfe82a2-ace5-409f-9814-effd25f18dd3" /> \
 Static website is active and reachable.
 
+## Deliverable 4
+<img width="872" height="824" alt="{ECDEE4EB-8B37-4DA9-AAFF-F7F9E853682A}" src="https://github.com/user-attachments/assets/125726dc-c551-4e8f-b483-40303c18711d" />
+<img width="1066" height="142" alt="{FC318238-5C99-4B4D-A117-5F5D9D9E5A25}" src="https://github.com/user-attachments/assets/cf581051-e3ca-44cc-bbb7-0caafa942c3a" />
+
+## Deliverable 5
+<img width="350" height="247" alt="{3FF74154-752A-4463-B1C3-8B9A9BE14E7C}" src="https://github.com/user-attachments/assets/2c0e3500-6cdd-42fd-9afa-6d0e80902973" /> \
+Security group allows inbound http. See code in `floci` directory for further details.
+<img width="543" height="200" alt="{00095CF4-546B-4457-A7B2-A84D395C560E}" src="https://github.com/user-attachments/assets/d549e998-3fa9-49ad-8548-c94ceb3a56cd" /> \
+Using t3.micro as a data source.  See code in `floci` directory for further details.
+<img width="509" height="203" alt="{DE561374-5D6C-4FD8-BDED-505132C3CDE7}" src="https://github.com/user-attachments/assets/c05fe446-7c1d-4cb1-b25c-3c8cfb2cdb6c" /> \
+Using the 2023 Amazon Linux filter.  See code in `floci` directory for further details.
+<img width="1067" height="480" alt="{815B2A97-EEB2-4916-9352-17C812238460}" src="https://github.com/user-attachments/assets/69a41518-0714-46a2-9fe5-a61459f01145" /> \
+Logged in to ec2 container with key pair successfully
+
+
+
