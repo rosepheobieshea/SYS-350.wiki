@@ -7,6 +7,10 @@
 Docker containers work, and floci reports healthy 
 
 ## Deliverable 2
-<img width="746" height="312" alt="{3DDCA787-B6B0-4446-A0B7-1B2646A502AD}" src="https://github.com/user-attachments/assets/c4db8340-f702-4644-904f-d7d21aee33be" />
+<img width="746" height="312" alt="{3DDCA787-B6B0-4446-A0B7-1B2646A502AD}" src="https://github.com/user-attachments/assets/c4db8340-f702-4644-904f-d7d21aee33be" /> \
 Terraform init completes successfully. See code in `floci` directory for further details.
+
+## Deliverable 3
+<img width="1197" height="481" alt="{49B5D1F0-0081-4BE5-AF1A-2D7C7EF8F875}" src="https://github.com/user-attachments/assets/e3932d7e-16df-4bb5-937d-7d046ac240a8" /> \
+Statis website is active and reachable.
 
