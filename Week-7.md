@@ -11,6 +11,6 @@ Docker containers work, and floci reports healthy
 Terraform init completes successfully. See code in `floci` directory for further details.
 
 ## Deliverable 3
-<img width="1197" height="481" alt="{49B5D1F0-0081-4BE5-AF1A-2D7C7EF8F875}" src="https://github.com/user-attachments/assets/e3932d7e-16df-4bb5-937d-7d046ac240a8" /> \
-Statis website is active and reachable.
+<img width="1196" height="478" alt="{EBE371E8-0AD0-4D6E-AB25-7F3C0436A660}" src="https://github.com/user-attachments/assets/0bfe82a2-ace5-409f-9814-effd25f18dd3" /> \
+Static website is active and reachable.
 
