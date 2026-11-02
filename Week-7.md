@@ -28,5 +28,25 @@ Using the 2023 Amazon Linux filter.  See code in `floci` directory for further d
 <img width="1067" height="480" alt="{815B2A97-EEB2-4916-9352-17C812238460}" src="https://github.com/user-attachments/assets/69a41518-0714-46a2-9fe5-a61459f01145" /> \
 Logged in to ec2 container with key pair successfully
 
+## Deliverable 6
+<img width="331" height="283" alt="image" src="https://github.com/user-attachments/assets/1e9973da-05fb-4a41-a7e9-1f229b56a98e" /> \
+Code in `main.tf` matches lab requirements. See code repository for more details. \
+<img width="655" height="170" alt="image" src="https://github.com/user-attachments/assets/5dbffdc3-8a08-43cd-a79c-6080f8cf9f4d" /> \
+Completed terraform apply shows db_endpoint output. \
+<img width="744" height="430" alt="image" src="https://github.com/user-attachments/assets/08ef2d31-944c-4b6a-9033-f30bad4e2495" /> \
+Able to manipulate postgres database.
+
+## Deliverable 7
+<img width="745" height="184" alt="image" src="https://github.com/user-attachments/assets/274387b3-f885-45cb-9b1c-bc47335b1f4a" /> \
+`PHP-APP-READY` is returned, and hello message from php server is returned.
+
+## Deliverable 8
+See code section of repository for completed `main.tf`
+
+## Deliverable 9
+<img width="711" height="800" alt="image" src="https://github.com/user-attachments/assets/763fb6d1-d2a1-4aa5-ae27-819e3f66fd63" /> \
+Output partially omitted for brevity. \
+<img width="753" height="90" alt="image" src="https://github.com/user-attachments/assets/0beabddc-0ff9-42f5-b9b7-56e908da3754" /> \
+
 
 
