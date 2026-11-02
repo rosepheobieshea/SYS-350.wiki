@@ -25,4 +25,8 @@ The run alerted on an error with main.tf when I intentionally broke the formatti
 <img width="962" height="606" alt="image" src="https://github.com/user-attachments/assets/ef20a58a-1da9-4e2b-9523-e7c898a5866b" /> \
 And ran correctly when I fixed the formatting problem.
 
+## Deliverable 6
+Not currently working
+
+## Deliverable 7
 
