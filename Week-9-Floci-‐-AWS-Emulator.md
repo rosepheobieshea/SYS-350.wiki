@@ -47,6 +47,6 @@ See code section of repository for completed `main.tf`
 <img width="711" height="800" alt="image" src="https://github.com/user-attachments/assets/763fb6d1-d2a1-4aa5-ae27-819e3f66fd63" /> \
 Output partially omitted for brevity. \
 <img width="753" height="90" alt="image" src="https://github.com/user-attachments/assets/0beabddc-0ff9-42f5-b9b7-56e908da3754" /> \
-
-
-
+<img width="518" height="51" alt="image" src="https://github.com/user-attachments/assets/ebad5258-9c66-4348-bfc2-0d537c6de422" /> \
+<img width="747" height="63" alt="image" src="https://github.com/user-attachments/assets/cb48e736-832b-47ab-8460-3bf891c18e66" /> \
+<img width="623" height="38" alt="image" src="https://github.com/user-attachments/assets/591d583d-3a79-4147-9957-581b70345360" />
