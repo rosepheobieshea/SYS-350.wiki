@@ -28,7 +28,11 @@ Test passes when formatting is fixed
 ## Deliverable 6
 <img width="916" height="441" alt="{76A29C40-873F-44DA-93D8-3B9ECAF95858}" src="https://github.com/user-attachments/assets/e2c1b348-37f0-45f6-bc22-d1dc974d047a" />
 AWS Auth Failure after deleting skip_requesting_account_id \
-
+<img width="1155" height="865" alt="{F2F5A4AD-73AC-483E-8DCA-9E13DB567244}" src="https://github.com/user-attachments/assets/1400214f-9e70-403e-b901-0ee2ab48cdd1" /> \
+Plan and apply succeed after adding line back in
 
 ## Deliverable 7
 
+
+<img width="868" height="645" alt="{D0523B18-1B2C-4DEF-8502-D02EE4092E90}" src="https://github.com/user-attachments/assets/d87d1e19-3c16-4da3-9d4a-93022345d4e1" /> \
+Can't find lambda.zip
