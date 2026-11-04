@@ -33,6 +33,16 @@ Plan and apply succeed after adding line back in
 
 ## Deliverable 7
 
-
+## Step Ordering and the Env Block (Lesson 5, Beats 4 and 5)
 <img width="868" height="645" alt="{D0523B18-1B2C-4DEF-8502-D02EE4092E90}" src="https://github.com/user-attachments/assets/d87d1e19-3c16-4da3-9d4a-93022345d4e1" /> \
 Can't find lambda.zip
+<img width="1199" height="725" alt="{5E3ECFA8-4880-4AB2-BB99-FDE766FF5F21}" src="https://github.com/user-attachments/assets/69acb55d-62ee-4eaf-aced-d0b4241b180b" /> \
+Apply succeeds after fixing order.
+
+<img width="979" height="267" alt="{0F66A592-F1A8-45A3-B24A-D8916DF1EAF5}" src="https://github.com/user-attachments/assets/36740b0b-7203-4349-8644-c3829dc6b8e3" /> \
+Verify S3 fails when env block is not present in main.tf
+
+
+
+<img width="1226" height="729" alt="{2756D7CC-38E8-476F-92A9-1DEB20A802BE}" src="https://github.com/user-attachments/assets/d867f608-9893-4042-afa2-6410f1724776" /> \
+Succesful destroy
