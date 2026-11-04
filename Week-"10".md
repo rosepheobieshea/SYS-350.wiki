@@ -20,13 +20,13 @@ Pushing empty main branch does nothing to start the action. \
 Pushing the cicd branch does trigger the action to run.
 
 ## Deliverable 5
-<img width="941" height="649" alt="image" src="https://github.com/user-attachments/assets/a5b401d9-430c-4e1b-acbe-0e2d43e065aa" /> \
-The run alerted on an error with main.tf when I intentionally broke the formatting. \
-<img width="962" height="606" alt="image" src="https://github.com/user-attachments/assets/ef20a58a-1da9-4e2b-9523-e7c898a5866b" /> \
-And ran correctly when I fixed the formatting problem.
+<img width="1224" height="782" alt="{2FAE4FDB-33AB-4518-BB2A-00A908B018A1}" src="https://github.com/user-attachments/assets/47491048-ead1-4455-8db6-99bbfd7fe3ca" /> \
+Test fails when I mess up the formatting
+<img width="901" height="826" alt="{55B7938D-B25D-4813-B292-C59687913E90}" src="https://github.com/user-attachments/assets/82f01cf8-ddc2-49a0-bae5-9717151e0927" /> \
+Test passes when formatting is fixed
 
 ## Deliverable 6
-Not currently working
-
+<img width="916" height="441" alt="{76A29C40-873F-44DA-93D8-3B9ECAF95858}" src="https://github.com/user-attachments/assets/e2c1b348-37f0-45f6-bc22-d1dc974d047a" />
+AWS Auth Failure 
 ## Deliverable 7
 
