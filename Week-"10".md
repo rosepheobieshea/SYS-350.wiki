@@ -27,6 +27,8 @@ Test passes when formatting is fixed
 
 ## Deliverable 6
 <img width="916" height="441" alt="{76A29C40-873F-44DA-93D8-3B9ECAF95858}" src="https://github.com/user-attachments/assets/e2c1b348-37f0-45f6-bc22-d1dc974d047a" />
-AWS Auth Failure 
+AWS Auth Failure after deleting skip_requesting_account_id \
+
+
 ## Deliverable 7
 
